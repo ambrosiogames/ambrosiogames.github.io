@@ -1,0 +1,5 @@
+# Ambrosio Games: todo el sitio es público
+User-agent: *
+Allow: /
+
+Sitemap: https://ambrosiogames.com/sitemap.xml

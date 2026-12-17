@@ -1,0 +1,23 @@
+# Ambrosio Games
+
+> Ambrosio Games es un estudio indie español de videojuegos formado por universitarios. Hace juegos pequeños, con humor y personajes adorables. Su proyecto principal es Choncho, un juego sobre un gato rechoncho (demo en enero de 2027 y juego completo a finales de 2027). Web oficial: https://ambrosiogames.com · Contacto: contact@ambrosiogames.com
+
+## Juegos
+
+- [Choncho](https://ambrosiogames.com/choncho.html): En desarrollo. Los ratones se han llevado todo el pescado y Choncho, un gato rechoncho, quiere recuperarlo. Come peces para ganar peso y arrolla a los enemigos rodando; cada golpe le hace perder "chonchez". Demo en enero de 2027 y juego completo a finales de 2027. Música y efectos de Akziom T; assets de Kenney. Tráiler: https://youtu.be/WmKp30z-qOI · itch.io: https://hectortl.itch.io/choncho
+- [Ambrosio](https://ambrosiogames.com/ambrosio.html): Disponible. Pequeño juego sin objetivos con Ambrosio, la mascota del estudio. Android, paga lo que quieras. itch.io: https://hectortl.itch.io/ambrosio
+- [Ambrosio's Super Duper Fun Wheel](https://ambrosiogames.com/ambrosio.html#rueda): Disponible. Juego de puzle para el navegador: gira la rueda y gana un «bazillón» de dólares (de mentira). itch.io: https://hectortl.itch.io/ambrosios-super-duper-fun-wheel
+
+## Equipo
+
+- Agustín Garcia Denoël (La Maison de L'encre): arte e ilustración. Artista del estudio; dibuja a tinta y da forma visual a los personajes. Correo: garciadenoelagustin@gmail.es
+- Iván Martín Fernández: marketing, gestión empresarial y relaciones comerciales. Contacto para prensa, negocios y colaboraciones. Correo: ivanmartin.rabago@gmail.com
+- Héctor Trigo Luján: desarrollo. Creador de Choncho y de los juegos de Ambrosio. Correo: htrigo329@gmail.com · X: https://twitter.com/HectorTL4 · itch.io: https://hectortl.itch.io
+
+## Páginas
+
+- [Inicio](https://ambrosiogames.com/): presentación del estudio y de sus juegos
+- [Equipo](https://ambrosiogames.com/nosotros.html): historia del estudio y quién lo forma
+- [Noticias](https://ambrosiogames.com/noticias.html): novedades y fechas
+- [Contacto](https://ambrosiogames.com/contacto.html): correos de contacto
+- [Newsletter](https://ambrosiogames.com/newsletter.html): suscripción a las novedades por correo (Buttondown)

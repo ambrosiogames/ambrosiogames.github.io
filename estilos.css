@@ -147,3 +147,4 @@ footer a:hover{color:var(--naranja)}
 .juego img.ambrosio-img,.ficha-img.ambrosio{object-fit:contain;background:#fff5c7;padding:8px}
 .ficha-img{background:#fff5c7}
 .gato.mascota{width:min(170px,45vw);filter:none}
+.alias{font-style:italic;font-weight:700;margin:-4px 0 6px}
