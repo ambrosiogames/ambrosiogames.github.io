@@ -116,6 +116,7 @@ form label{display:block;font-weight:800;margin-bottom:8px}
 input[type=email]{width:100%;font:inherit;padding:12px 18px;border:3px solid var(--navy);border-radius:999px;background:#fff;margin-bottom:14px}
 form .acepto{font-weight:400;display:flex;gap:10px;align-items:flex-start}
 form .acepto input{margin-top:6px;accent-color:var(--naranja)}
+.embeddable-buttondown-form button.boton{display:block;margin:18px auto 0}
 .lista-legal p+p{margin-top:10px}
 
 /* Pie */
@@ -144,7 +145,6 @@ footer a:hover{color:var(--naranja)}
 .video-enlace .play::after{content:"";position:absolute;left:34px;top:15px;border-left:26px solid #fff;border-top:15px solid transparent;border-bottom:15px solid transparent}
 .video-texto{position:absolute;left:0;right:0;bottom:0;padding:10px 14px;background:rgba(29,48,72,.85);font-weight:900}
 @media (prefers-reduced-motion:reduce){.video-enlace img{transition:none}}
-.juego img.ambrosio-img,.ficha-img.ambrosio{object-fit:contain;background:#fff5c7;padding:8px}
 .ficha-img{background:#fff5c7}
 .gato.mascota{width:min(170px,45vw);filter:none}
 .alias{font-style:italic;font-weight:700;margin:-4px 0 6px}
